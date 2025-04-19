@@ -6,6 +6,7 @@ A: 해당 이슈는 K9S관련 [이슈](https://github.com/derailed/k9s/issues/86
 
 
 Q: Static Pod 경로가 어디인가요?
+
 A: K3S Static Pod경로는 K8S랑 조금 다릅니다. K3S에서는 `/var/lib/rancher/k3s/agent/pod-manifests/`가 Static Pod 디렉토리입니다. 우선 multipass worker node shell에 접속해주신 다음 아래 명령어 순서대로 진행해주세요
 ```
 sudo -i
